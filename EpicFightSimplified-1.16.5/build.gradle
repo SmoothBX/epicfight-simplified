@@ -1,0 +1,38 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'maven-publish'
+}
+
+group = 'com.smooth'
+version = '1.0.0'
+archivesBaseName = 'EpicFightSimplified-1.16.5'
+
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+
+minecraft {
+    mappings channel: 'official', version: '1.16.5'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.16.5-36.2.34'
+}
+
+jar {
+    manifest {
+        attributes([
+            "Specification-Title": "EpicFightSimplified",
+            "Specification-Vendor": "smooth",
+            "Specification-Version": "1",
+            "Implementation-Title": "EpicFightSimplified",
+            "Implementation-Version": version,
+            "Implementation-Vendor" :"smooth",
+            "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+}

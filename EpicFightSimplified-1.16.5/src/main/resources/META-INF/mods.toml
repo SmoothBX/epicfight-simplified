@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="epicfightlite"
+version="1.0.0"
+displayName="Epic Fight Simplified"
+description='''
+Un mod simple qui ajoute attaque spéciale, défense et barre d'endurance.
+'''
